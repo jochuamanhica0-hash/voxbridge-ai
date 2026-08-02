@@ -1,0 +1,45 @@
+# === Core API ===
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+websockets==12.0
+
+# === Speech-to-Text ===
+faster-whisper==1.0.0
+
+# === Audio ===
+sounddevice==0.4.7
+soundfile==0.12.1
+librosa==0.10.1
+numpy==1.26.4
+pydub==0.25.1
+
+# === Mandarin / Phoneme Tools ===
+pypinyin==0.51.0
+jieba==0.42.1
+
+# === OS / System Control ===
+pyautogui==0.9.54
+pyperclip==1.9.0
+pynput==1.7.7
+pygetwindow==0.0.9
+pywin32==308
+pywinauto==0.6.8
+
+# === Voice Activity Detection ===
+silero-vad==5.1.2
+
+# === Database ===
+# sqlite3 is built-in
+
+# === Utilities ===
+pyyaml==6.0.1
+python-dotenv==1.0.0
+loguru==0.7.2
+aiofiles==23.2.1
+python-multipart==0.0.9
+
+# === TTS (Piper called via subprocess — no pip install needed) ===
+
+# === Dev / Test ===
+pytest==8.0.0
+httpx==0.27.0

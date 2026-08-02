@@ -1,0 +1,128 @@
+.feedback-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+}
+
+.feedback-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+  color: var(--text-muted);
+}
+
+.fb-empty-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.fb-empty-hint {
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.fb-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.fb-sub-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.fb-clear {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fb-clear-text {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.fb-guidance-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fb-guidance-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.fb-bullet {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.fb-guidance-text {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+
+.fb-errors {
+  padding-top: 4px;
+  border-top: 1px solid var(--border);
+}
+
+.fb-error-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.fb-error-chip {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-family: 'Courier New', monospace;
+  background: rgba(248, 113, 113, 0.1);
+  color: #f87171;
+  border: 1px solid rgba(248, 113, 113, 0.2);
+}
+
+.fb-exercises {
+  padding-top: 4px;
+  border-top: 1px solid var(--border);
+}
+
+.fb-exercise-pairs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fb-pair {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  background: var(--accent-dim);
+  color: var(--accent-hover);
+  border: 1px solid rgba(79, 124, 255, 0.25);
+  letter-spacing: 0.02em;
+}

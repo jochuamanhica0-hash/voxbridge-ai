@@ -1,0 +1,39 @@
+stt:
+  model: "base"          # Options: tiny, base, small, medium
+  language: "zh"         # zh = Mandarin, en = English, null = auto-detect
+  device: "cpu"
+  compute_type: "int8"   # int8 = fastest on CPU
+  word_timestamps: true
+
+audio:
+  sample_rate: 16000
+  channels: 1
+  dtype: "float32"
+  max_duration_seconds: 10
+  temp_dir: "temp"
+
+therapy:
+  min_errors_before_feedback: 1
+  tone_analysis_enabled: true
+  feedback_language: "en"      # Language for corrective guidance text
+
+database:
+  path: "data/database/voxbridge.db"
+
+tts:
+  enabled: true
+  engine: "piper"
+  piper_exe: "models/piper/piper.exe"
+  piper_model: "models/piper/zh_TW-default.onnx"
+
+api:
+  host: "127.0.0.1"
+  port: 8765
+
+logging:
+  level: "INFO"
+  file: "logs/voxbridge.log"
+
+user:
+  default_name: "User"
+  language: "zh-TW"

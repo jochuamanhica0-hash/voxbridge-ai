@@ -1,0 +1,202 @@
+.therapy-session {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+}
+
+.ts-loading, .ts-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.ts-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ts-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.ts-controls {
+  display: flex;
+  gap: 6px;
+}
+
+.ts-select {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  cursor: pointer;
+  outline: none;
+}
+
+.ts-select:focus {
+  border-color: var(--accent);
+}
+
+.ts-progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ts-progress-text {
+  font-size: 11px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.ts-progress-bar {
+  flex: 1;
+  height: 3px;
+  background: var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.ts-progress-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.ts-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background: var(--bg-secondary);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  overflow-y: auto;
+}
+
+.ts-target-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 4px;
+}
+
+.ts-target {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+}
+
+.ts-romanization {
+  font-size: 15px;
+  color: var(--accent-hover);
+  font-style: italic;
+}
+
+.ts-translation {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.ts-focus {
+  margin-top: 4px;
+  padding: 10px 12px;
+  background: var(--accent-dim);
+  border-radius: 8px;
+  border: 1px solid rgba(79, 124, 255, 0.2);
+}
+
+.ts-focus-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.ts-focus-text {
+  font-size: 12px;
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.ts-instruction {
+  padding: 8px 12px;
+  background: rgba(251, 191, 36, 0.08);
+  border-radius: 6px;
+  border: 1px solid rgba(251, 191, 36, 0.2);
+}
+
+.ts-instruction-text {
+  font-size: 12px;
+  color: var(--warning);
+  line-height: 1.5;
+}
+
+.ts-command-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.ts-command-text {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.ts-nav {
+  display: flex;
+  gap: 8px;
+}
+
+.ts-btn {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.ts-btn:hover:not(:disabled) {
+  background: var(--bg-card-hover);
+  color: var(--text-primary);
+}
+
+.ts-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.ts-btn-primary {
+  background: var(--accent-dim);
+  border-color: rgba(79, 124, 255, 0.35);
+  color: var(--accent-hover);
+}
+
+.ts-btn-primary:hover:not(:disabled) {
+  background: rgba(79, 124, 255, 0.25);
+}

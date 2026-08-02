@@ -1,0 +1,30 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Downloaded models (large files — gitignored)
+models/
+
+# Temp audio files
+temp/
+
+# Database
+data/database/*.db
+
+# Logs
+logs/
+
+# Build output
+dist/
+dist-installer/
+*.spec
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
